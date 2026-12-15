@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Focus Filter Suite: Privacy Policy</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#222}h1{font-size:28px}h2{margin-top:28px}</style></head><body>
+<h1>Focus Filter Suite: Privacy Policy</h1>
+<p>Last updated: 15 December 2026</p>
+<p>Focus Filter Suite is a browser extension that blocks and limits distracting websites using rules the user writes. This policy says what data it handles. In short: <strong>the developer receives no data.</strong> The extension has no developer server, no analytics, no advertising and no tracking.</p>
+<h2>What stays on your device</h2>
+<p>The extension stores the following in your browser&#x27;s extension storage:</p>
+<ul>
+<li>your rules, delay settings, goals and pending changes;</li>
+<li>time-spent counts and block-screen counts for the sites you chose to watch, used for limits, the Today view and the weekly report (kept up to 400 days);</li>
+<li>answers you type on &quot;what are you here to do?&quot; screens;</li>
+<li>settings such as an optional partner-lock code (stored only as a salted hash).</li>
+</ul>
+<p>If your browser sync is turned on, the browser may copy your rules and settings between your own devices through the browser vendor&#x27;s sync service. The developer cannot see that data.</p>
+<h2>What is sent off your device, and only if you turn it on</h2>
+<p>Each of these features is off until you set it up yourself.</p>
+<p>1. <strong>AI check (optional).</strong> If you add an Anthropic API key, the extension sends the title, URL path, a short text excerpt of the page, and video or post titles and channel names to Anthropic&#x27;s API (api.anthropic.com), using your own key, to decide whether the page is on or off topic. See Anthropic&#x27;s privacy policy for how it handles that data. If you point the extension at a local model on your own computer instead, the data goes only to that address.</p>
+<p>2. <strong>Rule sync through GitHub (optional).</strong> If you add a GitHub token, your rules are saved to a secret gist in your own GitHub account (api.github.com) so your devices can share them. Your token is used only to talk to GitHub.</p>
+<p>3. <strong>Accountability messages (optional).</strong> If you enter a notification address (for example an ntfy.sh topic or a webhook), the extension sends short messages to it, such as a rule change you queued with your reason, block-screen counts and a weekly summary. They go only to the address you chose.</p>
+<p>4. <strong>Clock check.</strong> To stop clock changes from being used to dodge delays, the extension occasionally makes a plain request to a public connectivity-check address (detectportal.firefox.com or google.com) and reads the time from the response. No personal data is sent beyond what any web request contains, such as your IP address.</p>
+<p>5. <strong>Companion app on Android (optional).</strong> On Firefox for Android, if you enter a pairing token, the extension talks to the Focus Filter Suite app on the same phone (127.0.0.1). This does not leave the device.</p>
+<h2>What we do not do</h2>
+<ul>
+<li>We do not sell or transfer user data to third parties, except as described above to provide a feature you turned on.</li>
+<li>We do not use data for anything unrelated to blocking distractions, and not for advertising, profiling, creditworthiness or lending.</li>
+<li>We do not read your browsing history for any purpose other than applying your rules on your own device.</li>
+</ul>
+<h2>Your control</h2>
+<p>Remove the extension and its stored data is deleted by the browser. You can delete the GitHub gist, your API key or your notification address at any time. Turning a feature off stops the data it sends.</p>
+<h2>Contact</h2>
+<p>Questions: [your email address]</p>
+</body></html>
